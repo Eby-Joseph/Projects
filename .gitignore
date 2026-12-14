@@ -1,0 +1,6 @@
+﻿# Dependencies and generated files
+**/node_modules/
+**/dist/
+**/.angular/cache/
+**/.git-backups/
+.git-meta/

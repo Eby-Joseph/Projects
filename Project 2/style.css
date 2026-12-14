@@ -1,0 +1,118 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    margin: 0;
+    color: #263449;
+}
+
+/* Navbar */
+.navbar {
+    background-color: white !important;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #0756a3;
+}
+
+.nav-link {
+    font-size: 17px;
+    margin: 0 8px;
+    color: #263449;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0879d9;
+}
+
+/* Search button */
+.btn-outline-success {
+    color: #0756a3;
+    border-color: #0756a3;
+}
+
+.btn-outline-success:hover {
+    background-color: #0756a3;
+    color: white;
+}
+
+/* Homepage section */
+.hero-section {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 30px;
+}
+
+/* Carousel */
+.carousel {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Text section */
+.hero-content {
+    padding: 40px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    color: #0756a3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #526174;
+}
+
+/* Small decorative line */
+.hero-content h1::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background-color: #0879d9;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+
+    .hero-section {
+        margin-top: 20px;
+        padding: 15px;
+    }
+
+    .hero-content {
+        padding: 25px 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .carousel-item img {
+        height: 280px;
+    }
+}

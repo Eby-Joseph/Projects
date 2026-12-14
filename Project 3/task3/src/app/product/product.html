@@ -1,0 +1,17 @@
+<div class="row">
+@for (item of cards; track item.id) {
+  <div class="col">
+    <div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <img src="{{ item.image }}" class="card-img" alt="IVIN">
+    <h5 class="mt-2 mb-0"> {{ item.title }} </h5>
+    <p class="card-text fg-2">{{ item.description }}</p>
+    <small class="fg-3">Last updated 3 mins ago</small>
+  </div>
+</div>
+  </div>
+} @empty {
+  <li>There are no items.</li>
+}
+ 
+</div>

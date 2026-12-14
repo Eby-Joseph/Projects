@@ -1,0 +1,146 @@
+/* This external CSS file is used by all five HTML pages. */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
+    margin: 0;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #111111;
+    padding: 12px 7%;
+}
+
+.navbar-title {
+    color: white;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.navbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #555555;
+}
+
+/* Main white area on each page */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+}
+
+h1 {
+    color: #111111;
+}
+
+h2 {
+    color: #333333;
+}
+
+p, li {
+    line-height: 1.6;
+}
+
+/* Home page introduction: text and photo sit side by side. */
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #cccccc;
+}
+
+.intro-text {
+    width: 60%;
+    min-width: 250px;
+}
+
+.small-heading {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #666666;
+}
+
+/* Profile picture. The image file is named profile.png. */
+.profile {
+    width: 230px;
+    height: 265px;
+    object-fit: cover;
+    border: 3px solid #111111;
+}
+
+.button {
+    display: inline-block;
+    background-color: #111111;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.button:hover {
+    background-color: #555555;
+}
+
+/* Information boxes on the home page. */
+.info-row, .card-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.info-card, .card {
+    background-color: #eeeeee;
+    padding: 15px;
+    width: 28%;
+    min-width: 190px;
+}
+
+.info-card h3, .card h2, .card h3 {
+    margin-top: 5px;
+}
+
+.section {
+    padding: 20px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.section a, .card a {
+    color: #111111;
+    font-weight: bold;
+}
+
+.note {
+    background-color: #eeeeee;
+    padding: 12px;
+}
+
+.footer {
+    text-align: center;
+    color: #666666;
+    padding: 10px;
+    font-size: 13px;
+}

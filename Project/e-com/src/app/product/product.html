@@ -1,0 +1,18 @@
+<div class="container py-4">
+  <div class="row g">
+  @for (item of cards; track item.id) {
+    <div class="col-3">
+      <section class="card" style="max-width: 320px">
+        <img src="{{ item.image }}" class="card-img-top" alt="{{ item.name }}">
+        <div class="card-body">
+          <h4 class="card-title">{{ item.name }}</h4>
+          <p class="card-text">{{ item.description }}</p>
+          <a [routerLink]="['/product',item.id]"] class="btn btn-primary">View Details</a>
+        </div>
+      </section>
+    </div>
+  } @empty {
+    <li>There are no items.</li>
+  }
+  </div>
+</div>
